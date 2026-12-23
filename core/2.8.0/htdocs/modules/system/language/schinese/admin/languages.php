@@ -1,8 +1,8 @@
 <?php
 
-define('_AM_SYSTEM_LANGUAGES_FLAG', '标志（可选）');
-define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', '自动标记（基于语言）');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', '自动分配一个标志。从图像/标志中选择本地 PNG 来覆盖它，或清除文件名以恢复自动选择。');
+define('_AM_SYSTEM_LANGUAGES_FLAG', '旗帜（可选）');
+define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', '自动旗帜（基于语言）');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', '系统会自动分配一面旗帜。可从 images/flags 中另选一面，或选择自动旗帜以恢复。');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', '下载结果');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', '下载并安装');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP 发送到浏览器（未安装）');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d 源文件已更新。源备份�
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', '代码预览');
 define('_AM_SYSTEM_LANGUAGES_FILTER', '按语言名称或代码过滤');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', '选定的（包括隐藏行）：');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', '向新访客显示其浏览器的语言（如果该语言已在此启用）');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', '否则，新访客看到默认语言。语言区块和用户资料中的语言始终优先。');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', '清除翻译缓存');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', '手动编辑后刷新翻译。还清除所有渲染的 Smarty 输出缓存。');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', '翻译和渲染的 Smarty 输出缓存已清除。');
