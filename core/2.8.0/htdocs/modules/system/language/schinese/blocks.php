@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', '块“等待内容”自 XOOPS 
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', '区块高度（行）');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', '语言');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', '语言显示方式');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', '国旗网格');
+define('_MB_SYSTEM_LANGUAGE_BOTH', '国旗和本地名称');
+define('_MB_SYSTEM_LANGUAGE_NAMES', '仅本地名称');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', '下拉列表');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', '列数（1–12）');
+define('_MB_SYSTEM_LANGUAGE_SIZE', '国旗宽度（像素，16–48）');

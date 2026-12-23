@@ -37,3 +37,6 @@ define('_CONTINUE', '继续');
 define('XOOPS_ERROR_ENCOUNTERED', '错误');
 define('XOOPS_ERROR_SEE_BELOW', '请参阅下面的消息。');
 define('_FILE_ACCESS_ERROR', '无法访问文件 %s');
+
+// ---- scaffolded for [schinese] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', '切换导航');

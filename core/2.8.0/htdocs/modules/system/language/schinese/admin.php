@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', '使用情况');
 define('_AM_SYSTEM_ACTIVE', '激活');
 define('_AM_SYSTEM_MENUS', '菜单');
 define('_AM_SYSTEM_MENUS_DESC', '管理站点导航菜单');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', '语言');
+define('_AM_SYSTEM_LANGUAGES_DESC', '管理已安装的界面语言、语言包状态和站点翻译覆盖。');

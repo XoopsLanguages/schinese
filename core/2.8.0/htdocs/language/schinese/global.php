@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [schinese] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', '显示密码');
+define('_HIDE_PASSWORD', '隐藏密码');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', '账户未保存：无法读取其当前级别。请重试。');
+define('_XOBJ_ERR_LEVEL_DEVICES', '账户未激活：无法清除其已记住的设备。请重试。');
+define('_XOBJ_ERR_LEVEL_CHANGED', '账户未保存：其级别在此期间已被他人更改。请重新加载该账户后重试。');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', '无法保存账户。');

@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', '最大长度：%s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', '您确定要退出登录吗？');
+
+// ---- scaffolded for [schinese] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', '密码包含不可使用的字符。');
+define('_US_PWDTOOLONG', '密码超出最大长度。');
+define('_US_FORGETDEVICES', '忘记已记住的设备');
+define('_US_FORGETDEVICES_CONFIRM', '要让所有记住此账户的设备停止自动登录吗？这些设备下次都会要求输入密码。其他设备上已打开的会话会保持到自然结束；若要同时结束它们，请更改您的密码。');
+define('_US_FORGETDEVICES_DONE', '已忘记您已记住的设备。这些设备下次都会要求输入密码。');
+define('_US_FORGETDEVICES_FAILED', '无法忘记您已记住的设备。请稍后重试。');
+define('_US_REMEMBER_NOT_CLEARED', '此设备上已记住的登录无法在服务器上清除。其所有者可在账户设置中使用“忘记已记住的设备”来停用它。');
+define('_US_LOGOUT_UNCONFIRMED', '此设备已退出登录，但站点无法确认其已记住的登录是否已被取消。如果您认为 Cookie 已被复制，请使用“忘记已记住的设备”或更改您的密码。');
+define('_US_REMEMBER_NOT_SAVED', '您已登录，但无法记住此设备。下次需要输入密码。');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', '网站管理员');
+define('_US_GROUP_USERS', '注册用户');
+define('_US_GROUP_ANONYMOUS', '匿名用户');
+define('_US_LANGUAGE', '语言');
+define('_US_LANGUAGE_DESC', '选择您账户使用的语言。');

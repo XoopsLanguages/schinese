@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', '私信');
 define('_MI_SYSTEM_MENUS_ACTIVE', '启用菜单系统');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', '启用内置菜单管理系统进行站点导航');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', '启用语言管理');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', '管理语言环境注册表、语言包、健康检查和站点翻译覆盖。');
 define('_MI_SYSTEM_BNAME14', '语言切换器');

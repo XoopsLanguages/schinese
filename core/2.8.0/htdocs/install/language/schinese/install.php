@@ -208,3 +208,12 @@ define('_WEBSITE_CENSOR_REPLACE', '哎呀');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [schinese] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', '显示密码');
+define('ADMIN_HIDE_PASSWORDS', '隐藏密码');
+define('ERR_PASSWORD_CHARACTER', '密码包含不可使用的字符。');
+define('TOGGLE_NAVIGATION', '切换导航');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', '此文件夹中未安装 XOOPS 库：缺少 vendor/autoload.php 或 XMF 库。请使用包含这些库的发布包，或在源代码根文件夹中运行 "composer install"。');

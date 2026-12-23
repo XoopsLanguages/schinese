@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', '宽度:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', '高度:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki链接');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki页面:');
+
+// ---- scaffolded for [schinese] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3 音频');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3 地址 (https://.../file.mp3)：');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', '无法上传图片：');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', '图片超出了此图片分类允许的大小。');

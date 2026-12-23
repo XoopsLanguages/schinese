@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', '禁用评论');
 define('_CM_USER', '名称');
 define('_CM_EMAIL', '电子邮件');
 define('_CM_URL', '网站');
+
+// ---- scaffolded for [schinese] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', '无法保存评论。');

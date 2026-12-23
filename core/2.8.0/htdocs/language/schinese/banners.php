@@ -33,7 +33,7 @@ define('_BANNERS_FINISHED', '已过期横幅');
 define('_BANNERS_STARTED', '开始日期');
 define('_BANNERS_ENDED', '结束日期');
 define('_BANNERS_MAIL_SUBJECT', '您在%s的横幅统计');
-define('_BANNERS_MAIL_MESSAGE', '%s处选定横幅的可用统计数据 %s :\n\n\n客户名称: %s\n横幅ID: %s\n横幅图片: %s\n横幅URL: %s\n\n购买的展示次数: %s\n已展示次数: %s\n剩余展示次数: %s\n收到的点击次数: %s\n点击百分比: %f \n\n\n报告生成于: %s');
+define('_BANNERS_MAIL_MESSAGE', '%s处选定横幅的可用统计数据 :\n\n\n客户名称: %s\n横幅ID: %s\n横幅图片: %s\n横幅URL: %s\n\n购买的展示次数: %s\n已展示次数: %s\n剩余展示次数: %s\n收到的点击次数: %s\n点击百分比: %f \n\n\n报告生成于: %s');
 define('_BANNERS_MAIL_NOT_OK', '发送您的电子邮件时出现错误。请联系网站管理员。');
 define('_BANNERS_MAIL_OK', '所选横幅的可用统计数据已发送到您的账户电子邮件地址。');
 define('_BANNERS_MAIL_ERROR', '客户%s没有关联的电子邮件。<br>请联系管理员');
@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>抱歉，Flash (.swf) 文件不再受支持。请�
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', '已退出广告面板');
+
+// ---- scaffolded for [schinese] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', '要退出横幅广告客户区吗？');
+define('_BANNERS_LOGGED_OUT', '您已退出横幅广告客户区。');
+define('_BANNERS_SEND_STATS_CONFIRM', '要将横幅 %d 的统计数据发送到您的账户电子邮件地址吗？');

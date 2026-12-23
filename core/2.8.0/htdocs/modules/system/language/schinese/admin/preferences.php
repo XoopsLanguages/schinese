@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', '双因素身份验证');
 define('_MD_AM_TWOFACTORMODEDSC', '“关闭”会暂停所有第二因素验证，同时保留每位会员的注册信息。“可选”允许会员注册身份验证器应用或邮件验证码，并对已注册的会员进行验证。');
 define('_MD_AM_TWOFACTORMODE_OFF', '关闭（已暂停）');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', '可选');
+
+// ---- scaffolded for [schinese] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', '编辑器');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'SCEditor 工具栏按钮');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', '在 SCEditor 工具栏中显示的按钮。它们保持标准顺序和分组；取消选中某个按钮即可将其隐藏。仅当 textsanitizer 的 config.php（xoops_data/configs/textsanitizer/）中启用了 mp3 扩展时，才会显示 mp3 按钮。');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor 插件');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', '要加载的 SCEditor 可选插件：autosave（恢复未发送的文本）、autoyoutube（将粘贴的 YouTube 链接转换为视频）、plaintext（以纯文本粘贴）、undo（撤销/重做历史）。');
+define('_MD_AM_SCEDITOR_EMOTICONS', '在 SCEditor 中启用表情符号吗？');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', '显示表情按钮，并在输入时将表情代码转换为图片。表情来自“系统 > 表情”。');
+define('_MD_AM_SCEDITOR_RESIZE', '允许调整 SCEditor 大小吗？');
+define('_MD_AM_SCEDITOR_RESIZEDSC', '允许用户拖动下边缘来调整编辑器大小。');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', '让 SCEditor 随内容增高吗？');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', '随着文本增多，自动增加编辑器的高度。');
+define('_MD_AM_SCEDITOR_SPELLCHECK', '在 SCEditor 中启用拼写检查吗？');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', '输入时使用浏览器的拼写检查功能。');
+define('_MD_AM_SCEDITOR_WIDTH', 'SCEditor 宽度');
+define('_MD_AM_SCEDITOR_WIDTHDSC', '默认宽度，例如 100% 或 600px。自行设置宽度的模块将保留其设置。');
+define('_MD_AM_SCEDITOR_HEIGHT', 'SCEditor 高度');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', '默认高度，例如 400px。自行设置高度的模块将保留其设置。');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'SCEditor 图片拖放分类');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', '接收拖放或粘贴到编辑器中的图片的图片分类 ID（参见“系统 > 图片”）。0 表示关闭此功能。只有已登录且有权上传到该分类的用户才能拖放图片。');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— 站点默认 —');

@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', '链接');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', '项目');
+
+// ---- scaffolded for [schinese] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', '没有已发布的安全公告涉及已安装的版本（通过 Packagist 检查）。');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', '安全公告检查不可用。');

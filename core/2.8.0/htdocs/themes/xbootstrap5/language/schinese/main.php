@@ -68,3 +68,35 @@ define('THEME_ACCOUNT_TOOLBAR', '工具栏');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', '评论查看选项');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', '区块编辑');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', '编辑此区块');
+define('THEME_TOOLBAR_SETTINGS', '设置');
+define('THEME_TOOLBAR_CONTROL_PANEL', '控制面板');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', '系统配置');
+define('THEME_TOOLBAR_PREFERENCES', '偏好设置');
+define('THEME_TOOLBAR_SYSTEM_MODULE', '系统模块');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', '常规设置');
+define('THEME_TOOLBAR_MENUS', '菜单');
+define('THEME_TOOLBAR_LANGUAGES', '语言');
+define('THEME_TOOLBAR_TOOLS', '工具');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', '系统选项');
+define('THEME_TOOLBAR_MODULES', '模块');
+define('THEME_TOOLBAR_BLOCKS', '区块');
+define('THEME_TOOLBAR_TEMPLATES', '模板');
+define('THEME_TOOLBAR_MAINTENANCE', '维护');
+define('THEME_TOOLBAR_DEBUGMODE', '调试模式');
+define('THEME_TOOLBAR_THIS_MODULE', '本模块');
+define('THEME_TOOLBAR_USER_TOOLS', '用户');
+define('THEME_TOOLBAR_USERS', '用户列表');
+define('THEME_TOOLBAR_GROUPS', '群组');
+define('THEME_TOOLBAR_RANKS', '等级');
+define('THEME_TOOLBAR_FIND', '查找');
+define('THEME_TOOLBAR_MAIL', '邮件');
+define('THEME_TOOLBAR_COMMENTS', '评论');
+define('THEME_TOOLBAR_IMAGE_TOOLS', '图片');
+define('THEME_TOOLBAR_IMAGES', '图片列表');
+define('THEME_TOOLBAR_AVATARS', '头像');
+define('THEME_TOOLBAR_SMILIES', '表情');
+define('THEME_TOOLBAR_BANNERS', '广告');

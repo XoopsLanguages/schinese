@@ -11,7 +11,7 @@ define('_AM_TH_代理', 'AGENT');
 define('_AM_TH_TYPE', '类型');
 define('_AM_TH_DESCRIPTION', '描述');
 define('_AM_TH_BADIPS','坏IP<br><br><span style="font-weight:normal;">每个IP写一行<br>空白表示允许所有IP</span>');
-define('_AM_TH_GROUP1IPS','组允许的 IP=1<br><br><span style="font-weight:normal;">为每个 IP 写一行.<br>192.168。表示 192.168。*<br> 空白表示允许所有 IP</span>');
+define('_AM_TH_GROUP1IPS','用户组 1 允许的 IP<br><br><span style="font-weight:normal;">每行输入一个地址或前缀。前缀以点或冒号结尾（192.168. 或 2001:db8:）。<br>请包含您当前的 IP，或留空以允许所有 IP。</span>');
 define('_AM_LABEL_COMPACTLOG', '紧凑日志');
 define('_AM_BUTTON_COMPACTLOG', '压缩！');
 define('_AM_JS_COMPACTLOGCONFIRM', '重复的 (IP,Type) 记录将被删除');
@@ -70,3 +70,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', '最后一小时');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [schinese] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', '两个列表均未保存。请输入包含您当前 IP 的有效用户组 1 地址或前缀，或将该字段留空以允许所有 IP。');

@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', '如果您需要更多使用 XOOPS 的帮助和信
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer包');
 
+
+// ---- scaffolded for [schinese] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', '编辑器');
+define('_OXYGEN_DARK_MODE', '深色模式');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', '没有已发布的安全公告涉及已安装的版本（通过 Packagist 检查）。');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', '安全公告检查不可用。');

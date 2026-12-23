@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '找到 %s 个用户');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', '没有此用户');
+
+// ---- scaffolded for [schinese] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', '电子邮件地址无效');

@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', '检查表');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', '分析表');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', '条记录');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', '优化表');
+
+// ---- scaffolded for [schinese] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', '无法创建或保护转储目录，因此未写入转储文件。');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', '转储文件已写入，但无法将其权限限制为仅所有者可访问 (0600)。请先检查该文件，再决定是否保留在服务器上。');
